@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Contact | Raksha Tiwari</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar sidebarGo">
+            <nav>
+                <ul>
+                    <li><a href="/">HOME</a></li>
+                    <li><a href="/about.html">ABOUT</a></li>
+                    <li><a href="/skills.html">SKILLS</a></li>
+                    <li><a href="/projects.html">PROJECTS</a></li>
+                    <li><a href="/contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="main">
+            <div class="hamburger">
+                <i class="fas fa-bars ham"></i>
+                <i class="fas fa-times cross"></i>
+            </div>
+            <div class="contactContainer">
+                <h1>Contact Me</h1>
+                <div class="contactContent">
+                    <div class="contactInfo">
+                        <h2>Get In Touch</h2>
+                        <p>Feel free to reach out for collaborations, job opportunities, or just to say hello!</p>
+                        
+                        <div class="infoItem">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>traksha898@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="infoItem">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Phone</h3>
+                                <p>+91-9369775224</p>
+                            </div>
+                        </div>
+                        
+                        <div class="infoItem">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Lucknow, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="socialLinks">
+                            <a href="https://linkedin.com/in/raksha-tiwari-65a906267/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/tiwariraksha" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.geeksforgeeks.org/user/traksh35mt/" target="_blank"><i class="fab fa-gg"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contactForm">
+                        <h2>Send Me a Message</h2>
+                        <form id="contactForm" action="traksha898@gmail.com" method="POST">
+                            <div class="formGroup">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="formGroup">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="formGroup">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            
+                            <div class="formGroup">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            
+                            <div class="formGroup checkboxGroup">
+                                <input type="checkbox" id="collaboration" name="collaboration">
+                                <label for="collaboration">I'm interested in collaborating on a project</label>
+                            </div>
+                            <input type="hidden" name="_next" value="traksha898@gmail.com">
+                            <button type="submit" class="submitBtn">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
